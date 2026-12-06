@@ -1,0 +1,17 @@
+---
+import MainLayout from "../layouts/Layout.astro";
+import AdminPanel from "../components/AdminPanel.jsx";
+import { getEvents, getSongs } from "../lib/portfolioStore.mjs";
+
+const initialEvents = getEvents();
+const initialSongs = getSongs();
+---
+
+<MainLayout title="Admin — SHHTE">
+  <AdminPanel
+    client:load
+    initialEvents={initialEvents}
+    initialSongs={initialSongs}
+  />
+</MainLayout>
+

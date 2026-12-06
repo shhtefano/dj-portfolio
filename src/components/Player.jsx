@@ -1,7 +1,9 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 
 export default function Player({ tracks = { previews: [], beats: [] } }) {
-  const [activeTab, setActiveTab] = useState('previews');
+  const hasPreviews = (tracks.previews || []).length > 0;
+  const hasBeats = (tracks.beats || []).length > 0;
+  const [activeTab, setActiveTab] = useState(hasPreviews ? 'previews' : 'beats');
   const [currentTrackIndex, setCurrentTrackIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -73,6 +75,9 @@ export default function Player({ tracks = { previews: [], beats: [] } }) {
     setIsPlaying(false);
     setCurrentTime(0);
     setDuration(0);
+    if (audioRef.current) {
+      audioRef.current.pause();
+    }
   }, [activeTab]);
 
   // 3. CAMBIO TRACCIA E MEDIA SESSION API
@@ -188,7 +193,7 @@ export default function Player({ tracks = { previews: [], beats: [] } }) {
     };
   }, [isPlaying, currentTrack]);
 
-  if (currentPlaylist.length === 0) {
+  if (!hasPreviews && !hasBeats) {
     return (
       <section className="py-[4rem] px-[2rem] max-w-[1200px] mx-auto bg-zinc-900/40 backdrop-blur-md text-white rounded-2xl border border-zinc-800/80 mt-20 text-center">
         <p className="text-zinc-500">Nessuna traccia caricata nel database.</p>
@@ -224,7 +229,12 @@ export default function Player({ tracks = { previews: [], beats: [] } }) {
         </div>
       </div>
 
-      {/* TWO-COLUMN LAYOUT */}
+      {currentPlaylist.length === 0 ? (
+        <div className="py-12 text-center border border-white/5 rounded-xl bg-white/[0.01]">
+          <p className="text-zinc-500 text-sm">Nessuna traccia abilitata in questa categoria.</p>
+        </div>
+      ) : (
+      /* TWO-COLUMN LAYOUT */
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
 
         {/* COLONNA SINISTRA */}
@@ -362,6 +372,7 @@ export default function Player({ tracks = { previews: [], beats: [] } }) {
         </div>
 
       </div>
+      )}
 
       <style flex="true">{`
         @keyframes spin-vinyl {

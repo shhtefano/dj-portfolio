@@ -1,0 +1,53 @@
+{
+  "songs": [
+    {
+      "src": "/music/Tracks/Bad Bunny - DTMF (Remix).mp3",
+      "category": "Tracks",
+      "title": "Bad Bunny - DTMF (Remix)",
+      "artist": "Shhte",
+      "enabled": false
+    },
+    {
+      "src": "/music/Tracks/Camoufly, okgiorgio - uhm (Remix).mp3",
+      "category": "Tracks",
+      "title": "Camoufly, okgiorgio - uhm (Remix)",
+      "artist": "Shhte",
+      "enabled": false
+    },
+    {
+      "src": "/music/Tracks/Fanculo x I Only Smoke When I Drink (Mashup).mp3",
+      "category": "Tracks",
+      "title": "Fanculo x I Only Smoke When I Drink (Mashup)",
+      "artist": "Shhte",
+      "enabled": false
+    },
+    {
+      "src": "/music/Tracks/Harder Better x The Largest (Mashup).mp3",
+      "category": "Tracks",
+      "title": "Harder Better x The Largest (Mashup)",
+      "artist": "Shhte",
+      "enabled": false
+    },
+    {
+      "src": "/music/Tracks/Kid Yugi - Grammelot (Remix).mp3",
+      "category": "Tracks",
+      "title": "Kid Yugi - Grammelot (Remix)",
+      "artist": "Shhte",
+      "enabled": false
+    },
+    {
+      "src": "/music/Beats/1 - (old school, soul, funk, 87bpm).mp3",
+      "category": "Beats",
+      "title": "1 - (old school, soul, funk, 87bpm)",
+      "artist": "Shhte",
+      "enabled": false
+    },
+    {
+      "src": "/music/Beats/2 - (old school, sample, 90bpm) - Preview.mp3",
+      "category": "Beats",
+      "title": "2 - (old school, sample, 90bpm) - Preview",
+      "artist": "Shhte",
+      "enabled": false
+    }
+  ]
+}
