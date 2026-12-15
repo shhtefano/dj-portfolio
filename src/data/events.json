@@ -264,6 +264,18 @@
     "ticketUrl": ""
   },
   {
+    "id": "2026-12-12-azimut-85e654",
+    "date": "2026-12-12",
+    "venue": "Azimut",
+    "city": "Torino",
+    "time": "23:00",
+    "type": "b2b",
+    "address": "Via Modena, 55, 10153 Torino TO",
+    "websiteUrl": "https://www.instagram.com/azimutclub/",
+    "mapsUrl": "https://maps.app.goo.gl/GKFU87vmXGpj6Z5A7",
+    "ticketUrl": "https://xceed.me/it/torino/event/florian-picasso-the-taste-dibba-gold-room-with-nox-sound-system-hosted-by-earwax/248863"
+  },
+  {
     "id": "2026-12-24-event-f32c85",
     "date": "2026-12-24",
     "venue": "???",
@@ -288,12 +300,36 @@
     "ticketUrl": ""
   },
   {
+    "id": "2026-12-29-event-6c741c",
+    "date": "2026-12-29",
+    "venue": "???",
+    "city": "???",
+    "time": "23:00",
+    "type": "main",
+    "address": "???",
+    "websiteUrl": "",
+    "mapsUrl": "",
+    "ticketUrl": ""
+  },
+  {
     "id": "2026-12-31-event-5d436c",
     "date": "2026-12-31",
     "venue": "???",
     "city": "???",
     "time": "23:00",
     "type": "b2b",
+    "address": "???",
+    "websiteUrl": "",
+    "mapsUrl": "",
+    "ticketUrl": ""
+  },
+  {
+    "id": "2027-01-02-event-8c98d7",
+    "date": "2027-01-02",
+    "venue": "???",
+    "city": "???",
+    "time": "23:00",
+    "type": "main",
     "address": "???",
     "websiteUrl": "",
     "mapsUrl": "",
