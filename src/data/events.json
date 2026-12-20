@@ -288,27 +288,15 @@
     "ticketUrl": ""
   },
   {
-    "id": "2026-12-26-event-d8b608",
+    "id": "2026-12-20-97-697807",
     "date": "2026-12-26",
-    "venue": "???",
-    "city": "???",
+    "venue": "97  - b2b Enodif",
+    "city": "Scicli",
     "time": "23:00",
     "type": "b2b",
-    "address": "???",
-    "websiteUrl": "",
-    "mapsUrl": "",
-    "ticketUrl": ""
-  },
-  {
-    "id": "2026-12-29-event-6c741c",
-    "date": "2026-12-29",
-    "venue": "???",
-    "city": "???",
-    "time": "23:00",
-    "type": "main",
-    "address": "???",
-    "websiteUrl": "",
-    "mapsUrl": "",
+    "address": "Via Mormino Penna",
+    "websiteUrl": "https://www.instagram.com/97_scicli/",
+    "mapsUrl": "https://maps.app.goo.gl/k3cah5sPzZ3AmyAa7",
     "ticketUrl": ""
   },
   {
@@ -318,18 +306,6 @@
     "city": "???",
     "time": "23:00",
     "type": "b2b",
-    "address": "???",
-    "websiteUrl": "",
-    "mapsUrl": "",
-    "ticketUrl": ""
-  },
-  {
-    "id": "2027-01-02-event-8c98d7",
-    "date": "2027-01-02",
-    "venue": "???",
-    "city": "???",
-    "time": "23:00",
-    "type": "main",
     "address": "???",
     "websiteUrl": "",
     "mapsUrl": "",
