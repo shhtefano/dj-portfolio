@@ -245,40 +245,48 @@ html[data-theme="light"] #about p {
   color: #000000 !important;
 }
 
-/* Contact component overrides */
-html[data-theme="light"] #contact {
+/* Contact & SendSongs component overrides */
+html[data-theme="light"] #contact,
+html[data-theme="light"] #send-songs {
   background: #ffffff !important;
   color: var(--text) !important;
 }
 
-html[data-theme="light"] #contact h2 {
+html[data-theme="light"] #contact h2,
+html[data-theme="light"] #send-songs h2 {
   color: var(--text) !important;
 }
 
-html[data-theme="light"] #contact .text-zinc-400 {
+html[data-theme="light"] #contact .text-zinc-400,
+html[data-theme="light"] #send-songs .text-zinc-400 {
   color: #52525b !important;
 }
 
-html[data-theme="light"] #contact p a[href^="mailto:djshhtefano"] {
+html[data-theme="light"] #contact p a[href^="mailto:djshhtefano"],
+html[data-theme="light"] #send-songs p a[href^="mailto:djshhtefano"] {
   color: var(--accent) !important;
 }
 
-html[data-theme="light"] #contact .bg-white {
+html[data-theme="light"] #contact .bg-white,
+html[data-theme="light"] #send-songs .bg-white {
   background: #09090b !important;
   color: #ffffff !important;
 }
 
-html[data-theme="light"] #contact .bg-white:hover {
+html[data-theme="light"] #contact .bg-white:hover,
+html[data-theme="light"] #send-songs .bg-white:hover {
   background: #27272a !important;
 }
 
-html[data-theme="light"] #contact .border-zinc-800 {
+html[data-theme="light"] #contact .border-zinc-800,
+html[data-theme="light"] #send-songs .border-zinc-800 {
   border-color: #d4d4d8 !important;
   background: #ffffff !important;
   color: #27272a !important;
 }
 
-html[data-theme="light"] #contact .border-zinc-800:hover {
+html[data-theme="light"] #contact .border-zinc-800:hover,
+html[data-theme="light"] #send-songs .border-zinc-800:hover {
   border-color: #a1a1aa !important;
   background: #f4f4f5 !important;
   color: #000000 !important;
