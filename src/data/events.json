@@ -302,13 +302,37 @@
   {
     "id": "2026-12-31-event-5d436c",
     "date": "2026-12-31",
-    "venue": "???",
-    "city": "???",
+    "venue": "Don Tabarè",
+    "city": "Scicli",
     "time": "23:00",
     "type": "b2b",
-    "address": "???",
-    "websiteUrl": "",
-    "mapsUrl": "",
+    "address": "Via Sant'Antonio 2",
+    "websiteUrl": "https://www.dontabare.it/",
+    "mapsUrl": "https://maps.app.goo.gl/Ap7UhDsWg8LrU1Af7",
+    "ticketUrl": ""
+  },
+  {
+    "id": "2027-01-02-don-tabar-97c94c",
+    "date": "2027-01-02",
+    "venue": "Don Tabarè",
+    "city": "Scicli",
+    "time": "23:00",
+    "type": "b2b",
+    "address": "Via Sant'Antonio 2",
+    "websiteUrl": "https://www.dontabare.it/",
+    "mapsUrl": "https://maps.app.goo.gl/Ap7UhDsWg8LrU1Af7",
+    "ticketUrl": ""
+  },
+  {
+    "id": "2027-01-05-97-2a5116",
+    "date": "2027-01-05",
+    "venue": "97",
+    "city": "Scicli",
+    "time": "23:00",
+    "type": "main",
+    "address": "Via Mormino Penna",
+    "websiteUrl": "https://www.instagram.com/97_scicli/",
+    "mapsUrl": "https://maps.app.goo.gl/k3cah5sPzZ3AmyAa7",
     "ticketUrl": ""
   }
 ]
